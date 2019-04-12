@@ -1,0 +1,1 @@
+Xamarin.Forms.Maps Map very limited capabilities
